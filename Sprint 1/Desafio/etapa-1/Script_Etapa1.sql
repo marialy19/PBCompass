@@ -18,18 +18,18 @@ insert into tb_cliente (idCliente, nomeCliente, cidadeCliente, estadoCliente, pa
 	group by idCliente 
 
 -- Confirmação da inserção dos dados
-select * from tb_cliente order by idCliente 
-
 select * from tb_locacao group by idCliente order by idCliente
 
+select * from tb_cliente order by idCliente 
+
 -- Deletamento das tabelas duplicadas desnecessárias na tb_locacao (exceto idCliente).
-alter table tb_locacao drop column nomeCliente
+alter table tb_locacao drop column nomeCliente;
 
-alter table tb_locacao drop column cidadeCliente
+alter table tb_locacao drop column cidadeCliente;
 
-alter table tb_locacao drop column estadoCliente
+alter table tb_locacao drop column estadoCliente;
 
-alter table tb_locacao drop column paisCliente
+alter table tb_locacao drop column paisCliente;
 
 -- TB_CARRO
 
@@ -41,20 +41,21 @@ create table tb_carro (
 	marcaCarro varchar, 
 	modeloCarro varchar,
 	anoCarro int,
+	idCombustivel int,
 	primary key ('idCarro'),
 	constraint 'fk_idCarro' foreign key ('idCarro') references tb_locacao('idCarro')
 )
 
 -- inserção dos dados da tabela tb_locacao na nova tabela tb_carro
-insert into tb_carro (idCarro, kmCarro, chassiCarro, marcaCarro, modeloCarro, anoCarro) 
-	select idCarro, kmCarro, chassiCarro, marcaCarro, modeloCarro, anoCarro 
+insert into tb_carro (idCarro, kmCarro, chassiCarro, marcaCarro, modeloCarro, anoCarro, idCombustivel) 
+	select idCarro, kmCarro, chassiCarro, marcaCarro, modeloCarro, anoCarro, idCombustivel 
 	from tb_locacao
 	group by idCarro 
 	
 -- Confirmação da inserção dos dados
-select * from tb_carro order by idCarro 
-
 select * from tb_locacao group by idCarro order by idCarro
+
+select * from tb_carro order by idCarro 
 
 -- Deletamento das tabelas duplicadas desnecessárias na tb_locacao (exceto idCarro).
 
@@ -68,14 +69,14 @@ alter table tb_locacao drop column modeloCarro
 
 alter table tb_locacao drop column anoCarro
 
--- TB_COMBUSTIVEL
+-- TB_GASOLINA
 
 -- Criando nova tabela com as colunas relacionadas a combustivel da tb_locacao.
 create table tb_combustivel (
 	idCombustivel int not null, 
 	tipoCombustivel varchar,
 	primary key ('idCombustivel'),
-	constraint 'fk_idCombustivel' foreign key ('idCombustivel') references tb_locacao('idCombustivel')
+	constraint 'fk_idCombustivel' foreign key ('idCombustivel') references tb_carro('idCombustivel')
 )
 
 -- inserção dos dados da tabela tb_locacao na nova tabela tb_combustivel
@@ -83,13 +84,17 @@ insert into tb_combustivel (idCombustivel, tipoCombustivel)
 	select idCombustivel, tipoCombustivel 
 	from tb_locacao
 	group by idCombustivel 
-	
+
 -- Confirmação da inserção dos dados
 select * from tb_combustivel order by idCombustivel
 
 select * from tb_locacao group by idCombustivel order by idCombustivel
 
--- Deletamento das tabelas duplicadas desnecessárias na tb_locacao (exceto idCombustivel).
+select * from tb_carro
+
+-- Deletamento das tabelas duplicadas desnecessárias na tb_locacao.
+
+alter table tb_locacao drop column idCombustivel
 
 alter table tb_locacao drop column tipoCombustivel
 

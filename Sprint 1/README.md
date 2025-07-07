@@ -64,6 +64,9 @@ Nas evidências a seguir serão mostradas as etapas de criação, inserção de 
 ![Evidencia 5](./Evidencias/Etapa1/Diagrama_S1E1.png)
 
 
+[Acesse aqui o código completo da Etapa 1.](./Desafio/etapa-1/Script_Etapa1.sql)
+
+
 ## Etapa 2
 
 
@@ -89,6 +92,9 @@ Durante a etapa 2 do desafio, foram utilizadas Views para a modelagem dimensiona
 
 
 ![Evidencia 8](./Evidencias/Etapa2/Diagrama_completo_concessionaria_desafio.png)
+
+
+[Acesse aqui o código completo da Etapa 2.](./Desafio/etapa-2/Script_Etapa2.sql)
 
 
 # Certificados
