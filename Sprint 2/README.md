@@ -17,6 +17,8 @@
 
 # Desafio da Sprint
 
+- [READ ME do desafio da Sprint 2](./Desafio/README.md)
+
 - [Script do desafio da Sprint 2](./Desafio/Etapa%201/Desafio_Sprint2.ipynb)
 
 - [Evidências do desafio da Sprint 2](./Evidencias/)
@@ -25,6 +27,6 @@
 # Certificados
 
 
-- [Certificado do Curso Data & Analytics - PB - AWS - 2/10](./Certificados/Certificado_DataAnalytics_1_10_AWS.pdf)
+- [Certificado do Curso Data & Analytics - PB - AWS - 2/10](./Certificados/Certificado_DataAnalytics_2_10_AWS.pdf)
 
 
