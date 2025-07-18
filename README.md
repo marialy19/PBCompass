@@ -12,3 +12,4 @@ Participei de projetos para desenvolvimento de sistemas Web simples, nos quais u
 ## Sprints do Programa de Bolsas
 
 1. [Sprint 1](./Sprint%201/README.md)
+2. [Sprint 2](./Sprint%202/README.md)
