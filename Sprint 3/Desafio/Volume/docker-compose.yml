@@ -1,0 +1,8 @@
+services:
+  teste1: # container
+    build:
+      context: ../Etapa1
+
+  teste2: # container
+    build:
+      context: ../Etapa2

@@ -1,0 +1,18 @@
+Q1: 
+
+---               count  Actual gross
+Artist                           
+Taylor Swift      4   381518786.5 
+
+ Q2: 
+
+ --- Tour title
+Renaissance World Tour    579800000.0
+Name: Actual gross, dtype: float64 
+
+ Q3: 
+
+ ---                 Tour title  Show_mais_lucrativo
+0            The Eras Tour         1.392857e+07
+1   Renaissance World Tour         1.035357e+07
+4  Reputation Stadium Tour         7.600846e+06

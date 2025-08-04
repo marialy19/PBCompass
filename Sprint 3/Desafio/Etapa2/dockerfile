@@ -1,0 +1,11 @@
+FROM python:3.12
+
+RUN pip install pandas
+
+RUN pip install matplotlib
+
+WORKDIR /job
+
+COPY . .
+
+CMD ["python", "./job.py"]
