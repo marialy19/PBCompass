@@ -19,9 +19,9 @@
 
 - [READ ME do desafio da Sprint 3](./Desafio/README.md)
 
-- [Etapa 1 do desafio da Sprint 3](./Desafio/Etapa%201/)
+- [Etapa 1 do desafio da Sprint 3](./Desafio/Etapa1/)
 
-- [Etapa 2 do desafio da Sprint 3](./Desafio/Etapa%202/)
+- [Etapa 2 do desafio da Sprint 3](./Desafio/Etapa2/)
 
 - [Etapa 3 do desafio da Sprint 3](./Desafio/Volume/)
 
