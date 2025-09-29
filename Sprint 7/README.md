@@ -20,4 +20,4 @@
 
 
 
-* [Certificado do Curso Data & Analytics - PB - AWS - 5/10](./Certificados/Certificado_Data-Analytics-AWS_7-10)
+* [Certificado do Curso Data & Analytics - PB - AWS - 7/10](./Certificados/Certificado_Data-Analytics-AWS_7-10.pdf)
