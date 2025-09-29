@@ -6,6 +6,8 @@
 
 **AWS S3:** No desafio da Sprint, novamente fiz a criação e gerenciamento de Buckets, assim como fiz upload de diversos arquivos ao Bucket.
 
+**AWS Glue:** Nesta Sprint, utilizei o Catalog e o Crawler do AWS Glue para carregar bases de dados e tabelas que se referem a Buckets do S3.
+
 
 
 # Desafio da Sprint
